@@ -1,0 +1,9 @@
+# Secrets
+.pw
+
+# Build output
+UTCie.app/
+UTCie.zip
+
+# macOS
+.DS_Store
